@@ -1,0 +1,137 @@
+.header {
+  background-color: #6a005a;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #ffb6c1;
+}
+
+.feedback-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--text-light); /* Fundo claro para o formulário */
+  border-radius: 8px;
+  font-family: var(--font-family);
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Sombra para destacar o formulário */
+}
+
+.feedback-container h2, .feedbacks-anteriores h2 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.feedback-container p {
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+}
+.feedback-form .form-label {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.feedback-form .btn {
+  background-color: var(--primary-color) !important;
+  color: var(--text-light);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.feedback-form .btn:hover {
+  background-color: var(--primary-light) !important;
+}
+
+.mensagem-sucesso {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* Seção de feedbacks anteriores */
+.feedbacks-anteriores {
+  max-width: 960px; /* Um pouco mais largo para os cards */
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.lista-feedbacks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.feedback-card {
+  background-color: var(--text-light);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08); /* Sombra mais visível */
+  padding: 1.5rem;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.feedback-card:hover {
+    transform: translateY(-5px); /* Pequena elevação no hover */
+}
+
+.feedback-mensagem {
+  font-style: italic;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.feedback-autor {
+  font-weight: bold;
+  color: var(--primary-color); /* Nome do autor em bordô */
+  margin-top: 1rem;
+  font-size: 0.9em;
+}
+
+.estrelas-container {
+  color: gold;
+  font-size: 1.2rem; /* Estrelas um pouco menores */
+  margin-bottom: 0.8rem;
+}
+.estrela {
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,17 @@
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Estilo para o botão de compra */
+.btn {
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--success-hover) !important;
+}

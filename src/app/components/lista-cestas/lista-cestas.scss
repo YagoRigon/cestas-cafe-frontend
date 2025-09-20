@@ -1,0 +1,21 @@
+.lista-container {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap to a new line */
+  justify-content: center; /* Centers items horizontally */
+  gap: 20px; /* Adds space between items */
+  padding: 20px;
+}
+
+
+.cesta-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 300px; /* You can adjust this width if needed */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

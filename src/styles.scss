@@ -1,0 +1,22 @@
+/* src/styles.css */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --primary-color: #800020; /* Nosso tom de Bordô */
+  --primary-light: #a02040; /* Um bordô um pouco mais claro para hovers */
+  --secondary-color: #f8f9fa; /* Um cinza claro quase branco */
+  --text-dark: #343a40; /* Texto escuro */
+  --text-light: #ffffff; /* Texto claro */
+  --success-color: #28a745; /* Verde para botões de sucesso/WhatsApp */
+  --success-hover: #218838; /* Verde mais escuro no hover */
+  --text-black: #000;
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    font-family: 'Open Sans', sans-serif; /* Adicionando uma fonte mais agradável */
+}
+
+/* Importar uma fonte do Google Fonts (opcional, mas melhora o visual) */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');

@@ -1,0 +1,9 @@
+<div class="card h-100 shadow-sm">
+    <img [src]="cesta.imagemUrl" [alt]="cesta.nome" class="card-img-top">
+    <div class="card-body d-flex flex-column">
+        <h5 class="card-title" style="color: var(--primary-color);">{{ cesta.nome }}</h5>
+        <p class="card-text">{{ cesta.descricao }}</p>
+        <p class="card-text fw-bold fs-5" style="color: var(--primary-color);">R$ {{ cesta.preco.toFixed(2) }}</p>
+        <button class="btn" style="background-color: var(--success-color); color: var(--text-light);" (click)="abrirWhatsApp()">Comprar pelo WhatsApp</button>
+    </div>
+</div>
