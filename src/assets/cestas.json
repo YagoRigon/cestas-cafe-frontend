@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "Cesta Clássica",
+    "descricao": "Uma seleção de pães frescos, bolos, geleias e frutas da estação. Perfeita para começar o dia!",
+    "preco": 85.00,
+    "imagemUrl": "https://picsum.photos/seed/picsum/200/300"
+  },
+  {
+    "id": 2,
+    "nome": "Cesta Romântica",
+    "descricao": "Contém croissants, muffins, suco de uva integral e um arranjo de flores. Ideal para surpreender quem você ama.",
+    "preco": 120.00,
+    "imagemUrl": "https://picsum.photos/id/237/200/300"
+  },
+  {
+    "id": 3,
+    "nome": "Cesta Fitness",
+    "descricao": "Feita com produtos naturais: iogurte, granola, mix de castanhas, frutas e pães integrais.",
+    "preco": 95.00,
+    "imagemUrl": "https://picsum.photos/200/300"
+  }
+]
